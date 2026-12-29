@@ -1,0 +1,10 @@
+name: ara5913
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Rural Irrigation Guide — Guide to drip and sprinkler irrigation for beginners (ARA 5913, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5913:
+    main: src/main.cr
